@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/ashutosh-akkole"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:akkoleashutosh01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://leetcode.com/u/ash13102000/"><img src="https://img.shields.io/badge/LeetCode-450%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/>
+  <a href="https://www.credly.com/badges/a7cd05e6-51c2-4155-83b0-b668116907cc/public_uri"><img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
 </p>
 
 ---
@@ -17,6 +17,7 @@
 - 🤖 I work on **agentic AI**: RAG, tool calling, MCP and LLM APIs wired into real backend systems
 - 🔬 Outside work I'm digging into **low-level systems**, including writing my own OS ([HinataOS](https://github.com/AshutoshAkkole/HinataOS))
 - 🎓 B.Tech in Computer Engineering, Vishwakarma Institute of Technology (CGPA 8.38)
+- ☁️ **AWS Certified Cloud Practitioner** ([verify on Credly](https://www.credly.com/badges/a7cd05e6-51c2-4155-83b0-b668116907cc/public_uri))
 - 📍 Pune, India · open to backend / platform engineering conversations
 
 ### 🚀 Highlights
