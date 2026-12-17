@@ -11,17 +11,17 @@
 
 ```go
 type Ashutosh struct {
-    Role     string   // "Software Engineer @ LogicMonitor"
-    Builds   []string // pipelines, query engines, microservices
+    Role      string   // "Software Engineer @ LogicMonitor"
+    Builds    []string // pipelines, query engines, microservices
     Exploring []string // agents & MCP, operating systems
-    Based    string   // "Pune, India"
+    Based     string   // "Pune, India"
 }
 ```
 
 ### ♟️ Opening moves
 
-> **e4** — observability backends at LogicMonitor, moving millions of events through Go & Kafka
-> **Nf3** — wiring LLMs into real systems: RAG, tool calling, MCP
+> **e4** — observability backends at LogicMonitor, moving millions of events through Go & Kafka<br/>
+> **Nf3** — wiring LLMs into real systems: RAG, tool calling, MCP<br/>
 > **Bc4** — going low-level with [HinataOS](https://github.com/AshutoshAkkole/HinataOS), my x86 OS from scratch
 
 ### 🧰 Toolbox
