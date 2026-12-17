@@ -27,7 +27,18 @@ type Ashutosh struct {
 ### 🧰 Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,java,ts,python,spring,kafka,redis,postgres,docker,kubernetes,aws,linux&perline=12" alt="tech stack" />
+  <a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" alt="Go" title="Go" height="48" /></a>
+  <a href="https://dev.java/"><img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" height="48" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" height="48" /></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" height="48" /></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" title="Spring Boot" height="48" /></a>
+  <a href="https://kafka.apache.org/"><img src="https://skillicons.dev/icons?i=kafka" alt="Apache Kafka" title="Apache Kafka" height="48" /></a>
+  <a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" title="Redis" height="48" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" height="48" /></a>
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" height="48" /></a>
+  <a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" height="48" /></a>
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" height="48" /></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" height="48" /></a>
 </p>
 
 ### 🔨 On the board
@@ -35,7 +46,7 @@ type Ashutosh struct {
 | | |
 |---|---|
 | ♟️ [**Chess for Humans**](https://github.com/AshutoshAkkole/chess-for-humans) | a coach that explains *why* your move was bad, at your rating · *in progress* |
-| 📦 [**Order & Inventory**](https://github.com/AshutoshAkkole/orderAndInventorySystem) | event-driven microservices that never oversell |
+| 📦 [**Order & Inventory**](https://github.com/AshutoshAkkole/orderAndInventorySystem) | shop backend with stock history and JWT auth · *in progress* |
 | 🏐 [**HinataOS**](https://github.com/AshutoshAkkole/HinataOS) | bootloader → kernel, one triple fault at a time |
 
 <p align="center">
