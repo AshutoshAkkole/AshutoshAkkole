@@ -34,7 +34,7 @@ type Ashutosh struct {
 
 | | |
 |---|---|
-| ♟️ **Chess for Humans** | a coach that explains *why* your move was bad, at your rating · *in progress* |
+| ♟️ [**Chess for Humans**](https://github.com/AshutoshAkkole/chess-for-humans) | a coach that explains *why* your move was bad, at your rating · *in progress* |
 | 📦 [**Order & Inventory**](https://github.com/AshutoshAkkole/orderAndInventorySystem) | event-driven microservices that never oversell |
 | 🏐 [**HinataOS**](https://github.com/AshutoshAkkole/HinataOS) | bootloader → kernel, one triple fault at a time |
 
